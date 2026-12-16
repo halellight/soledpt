@@ -91,7 +91,7 @@ header {
   position: sticky;
   top: 0;
   z-index: 20;
-  background: var(--on);
+  background: var(--bg);
   /* backdrop-filter: blur(10px); */
   /* border-bottom: 1px solid var(--line); */
   padding-block: 12px;
