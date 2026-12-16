@@ -4,7 +4,7 @@
   --mute: #62645d;
   --tile: #eef0ec;
   --line: #dcded7;
-  --blue: #1f3bd1;
+  --blue: #d80b0b;
   --on: #fff;
   --glass: rgba(255, 255, 255, .92);
   color-scheme: light;
@@ -20,7 +20,7 @@
     --mute: #a5a89e;
     --tile: #1e201b;
     --line: #33362e;
-    --blue: #8c9cff;
+    --blue: #ff8c8c;
     --on: #0d1030;
     --glass: rgba(18, 19, 16, .92);
     color-scheme: dark;
@@ -91,7 +91,7 @@ header {
   position: sticky;
   top: 0;
   z-index: 20;
-  background: #000000;
+  background: var(--fg);
   /* backdrop-filter: blur(10px); */
   /* border-bottom: 1px solid var(--line); */
   padding-block: 12px;
