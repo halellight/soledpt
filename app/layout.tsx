@@ -2,7 +2,7 @@ import type { Metadata, Viewport } from 'next';
 import './globals.css';
 
 export const metadata: Metadata = {
-  metadataBase: new URL(process.env.SITE_URL ?? 'http://localhost:3000'),
+  metadataBase: new URL(process.env.SITE_URL ?? 'https://soledpt.vercel.app'),
   title: { default: 'Sole Dpt. | Sneakers under ₦100K', template: '%s | Sole Dpt.' },
   description: 'Affordable sneakers for you.',
   icons: { icon: '/favicon.ico' },
