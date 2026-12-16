@@ -15,7 +15,7 @@ export const FEES: Record<string, number> = { Lagos: 3500, FCT: 4500, Rivers: 45
 
 export const STYLES: Record<string, string> = {
   essentials: 'Everyday Essentials', streetwear: 'Streetwear', running: 'Running & Performance',
-  minimalist: 'Minimalist Sneakers', retro: 'Retro Classics', statement: 'Statement Sneakers',
+  minimalist: 'Minimalist Sneakers', retro: 'Classics', statement: 'Statement Sneakers',
 };
 export const BRANDS = ['Nike', 'Adidas', 'New Balance', 'Puma', 'Asics', 'Converse', 'Reebok', 'Vans', 'Air Jordan'];
 export const STATES = 'Abia,Adamawa,Akwa Ibom,Anambra,Bauchi,Bayelsa,Benue,Borno,Cross River,Delta,Ebonyi,Edo,Ekiti,Enugu,FCT,Gombe,Imo,Jigawa,Kaduna,Kano,Katsina,Kebbi,Kogi,Kwara,Lagos,Nasarawa,Niger,Ogun,Ondo,Osun,Oyo,Plateau,Rivers,Sokoto,Taraba,Yobe,Zamfara'.split(',');

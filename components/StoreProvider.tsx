@@ -11,7 +11,7 @@ const StoreCtx = createContext<Ctx | null>(null);
 export const useStore = () => { const c = useContext(StoreCtx); if (!c) throw new Error('Missing StoreProvider'); return c; };
 
 const read = <T,>(k: string, d: T): T => { try { return JSON.parse(localStorage.getItem('sd-' + k) ?? '') ?? d; } catch { return d; } };
-const write = (k: string, v: unknown) => { try { localStorage.setItem('sd-' + k, JSON.stringify(v)); } catch {} };
+const write = (k: string, v: unknown) => { try { localStorage.setItem('sd-' + k, JSON.stringify(v)); } catch { } };
 
 export default function StoreProvider({ children }: { children: ReactNode }) {
   const [ready, setReady] = useState(false);
@@ -27,7 +27,7 @@ export default function StoreProvider({ children }: { children: ReactNode }) {
   const say = useCallback((t: string) => { setMsg(t); clearTimeout(timer.current); timer.current = setTimeout(() => setMsg(''), 2800); }, []);
   const add = useCallback((id: number, s: number) => {
     setCart((c) => c.some((l) => l.id === id && l.s === s) ? c.map((l) => l.id === id && l.s === s ? { ...l, q: l.q + 1 } : l) : [...c, { id, s, q: 1 }]);
-    say('Added to cart, EU ' + s);
+    say('Added to cart, Size ' + s);
   }, [say]);
   const change = useCallback((i: number, d: number) => setCart((c) => c.flatMap((l, n) => n !== i ? [l] : l.q + d < 1 ? [] : [{ ...l, q: l.q + d }])), []);
   const remove = useCallback((i: number) => setCart((c) => c.filter((_, n) => n !== i)), []);

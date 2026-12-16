@@ -51,8 +51,8 @@ export default async function Home() {
         </div>
       </section>
 
-      <Section title="The under ₦50K edit" products={under50} row href="/shop?max=50000" />
-      <Section title="The under ₦100K edit" products={under100} row href="/shop?max=99999" />
+      <Section title="Under ₦50K" products={under50} row href="/shop?max=50000" />
+      <Section title="Under ₦100K" products={under100} row href="/shop?max=99999" />
 
       <section className="camp">
         <span className="eyebrow">Seasonal rotation</span>
@@ -78,10 +78,10 @@ export default async function Home() {
       <section className="ethos">
         <div>
           <h2>Good style shouldn’t need an unreasonable budget.</h2>
-          <p className="mute prose">That’s why nothing in the Department costs more than ₦99,999—curated pairs, real stock, and transparent nationwide delivery.</p>
+          {/* <p className="mute prose">That’s why nothing in the Department costs more than ₦99,999—curated pairs, real stock, and transparent nationwide delivery.</p> */}
         </div>
         <a className="btn main" target="_blank" rel="noopener" href={wa('Hi Sole Dpt., please tell me when new pairs drop.')}>
-          Join the WhatsApp drop list
+          Join our WhatsApp community
         </a>
       </section>
     </>

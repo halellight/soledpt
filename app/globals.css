@@ -20,7 +20,7 @@
     --mute: #a5a89e;
     --tile: #1e201b;
     --line: #33362e;
-    --blue: #ff8c8c;
+    --blue: #d11f1f;
     --on: #0d1030;
     --glass: rgba(18, 19, 16, .92);
     color-scheme: dark;
@@ -588,6 +588,14 @@ section {
 .sale {
   color: var(--blue);
   font-weight: 700
+}
+
+/* globals.css */
+input,
+select,
+textarea {
+  font-size: 16px;
+  /* below 16px, iOS Safari zooms in on focus */
 }
 
 button,

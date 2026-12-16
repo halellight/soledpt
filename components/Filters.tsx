@@ -20,7 +20,7 @@ export default function Filters({ brands, colours, sizes, count }: { brands: str
     <div className="filters-bar">
       <div className="filters">
         {sel('brand', 'Brand', same(brands))}
-        {sel('size', 'EU size', same(sizes))}
+        {sel('size', 'Size', same(sizes))}
         {sel('colour', 'Colour', same(colours))}
         {sel('max', 'Price', [['50000', 'Under ₦50K'], ['75000', 'Under ₦75K'], ['99999', 'Under ₦100K']])}
         {sel('sort', 'Sort by', [['pop', 'Popularity'], ['low', 'Price: low to high'], ['high', 'Price: high to low']])}
