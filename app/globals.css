@@ -21,7 +21,7 @@
     --tile: #1e201b;
     --line: #33362e;
     --blue: #d11f1f;
-    --on: #0d1030;
+    --on: #121310;
     --glass: rgba(18, 19, 16, .92);
     color-scheme: dark;
   }
@@ -908,4 +908,16 @@ footer {
 
 #msg:empty {
   display: none
+}
+
+@supports (-webkit-touch-callout: none) {
+
+  input,
+  select,
+  textarea,
+  input[type="search"],
+  header input,
+  form input {
+    font-size: 16px !important;
+  }
 }
