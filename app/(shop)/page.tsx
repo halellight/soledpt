@@ -3,6 +3,10 @@ import { Section } from '@/components/Grid';
 import Photo from '@/components/Photo';
 import { getProducts } from '@/lib/catalog';
 import { BRANDS, STORE, STYLES, slugify, wa } from '@/lib/shared';
+import HampersSection from '@/components/HampersSection';
+
+// inside your home page JSX
+
 
 export const dynamic = 'force-dynamic';
 
@@ -24,7 +28,7 @@ export default async function Home() {
         )}
         <div className="hero-copy">
           {/* <span className="eyebrow">Curated under ₦100K</span> */}
-          <h1>Your next favourite pair starts here.</h1>
+          <h1>Your next pair is here.</h1>
           {/* <p className="mute hero-sub">Fresh sneakers at everyday prices. Always under ₦100,000, delivered nationwide.</p> */}
           <div className="hero-actions">
             <Link className="btn main" href="/shop">Shop sneakers</Link>
@@ -32,6 +36,7 @@ export default async function Home() {
           </div>
         </div>
       </section>
+      <HampersSection />
 
       <Section title="New arrivals" products={newest.slice(0, 8)} row href="/new" />
       <Section title="Best sellers" products={best} href="/shop?sort=pop" />
@@ -55,9 +60,9 @@ export default async function Home() {
       <Section title="Under ₦100K" products={under100} row href="/shop?max=99999" />
 
       <section className="camp">
-        <span className="eyebrow">Seasonal rotation</span>
+        <span className="eyebrow">December Sale</span>
         <h2>Detty December, sorted.</h2>
-        <p>Marked-down pairs for the season, while sizes last.</p>
+        <p>Get yours while stock still lasts.</p>
         <Link className="btn camp-btn" href="/sale">Shop the sale</Link>
       </section>
 
@@ -77,7 +82,7 @@ export default async function Home() {
 
       <section className="ethos">
         <div>
-          <h2>Good style shouldn’t need an unreasonable budget.</h2>
+          <h2>Not sure of the best shoe to get? Just ask</h2>
           {/* <p className="mute prose">That’s why nothing in the Department costs more than ₦99,999—curated pairs, real stock, and transparent nationwide delivery.</p> */}
         </div>
         <a className="btn main" target="_blank" rel="noopener" href={wa('Hi Sole Dpt., please tell me when new pairs drop.')}>
