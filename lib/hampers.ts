@@ -19,7 +19,7 @@ export const HAMPERS: Hamper[] = [
     slug: 'little-cheer-gift-bag',
     name: 'Little Cheer Gift Bag',
     price: 25000,
-    image: 'images/giftbag-1.jpg',
+    image: '/giftbag-1.jpg',
     blurb: 'Snacks, a candle and cosy socks in a ready-to-gift bag.',
     items: [
       'Gift bag with tissue paper and card',
@@ -35,7 +35,7 @@ export const HAMPERS: Hamper[] = [
     slug: 'the-detty-hamper',
     name: 'The Detty Hamper',
     price: 42000,
-    image: 'images/hamper-1.jpg',
+    image: '/hamper-1.jpg',
     blurb: 'Chocolates, cookies, a candle and a mug. A proper gift without the stress.',
     items: [
       'Hamper box with ribbon',
@@ -51,7 +51,7 @@ export const HAMPERS: Hamper[] = [
     slug: 'the-big-boss-hamper',
     name: 'The Big Boss Hamper',
     price: 58000,
-    image: 'images/hamper-2.jpg',
+    image: '/hamper-2.jpg',
     blurb: 'Our biggest box: chocolates, wine, cookies and a candle.',
     items: [
       'Premium hamper box with ribbon and card',

@@ -36,7 +36,7 @@ export default async function Home() {
           </div>
         </div>
       </section>
-      <HampersSection />
+
 
       <Section title="New arrivals" products={newest.slice(0, 8)} row href="/new" />
       <Section title="Best sellers" products={best} href="/shop?sort=pop" />
@@ -55,6 +55,8 @@ export default async function Home() {
           ))}
         </div>
       </section>
+
+      <HampersSection />
 
       <Section title="Under ₦50K" products={under50} row href="/shop?max=50000" />
       <Section title="Under ₦100K" products={under100} row href="/shop?max=99999" />
